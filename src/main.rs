@@ -1002,9 +1002,9 @@ fn parse_options() -> Result<Option<Options>, String> {
 
 fn print_help() {
     println!(
-        "Monte Carlo Monopoly landing simulator\n\
+        "Markopoly\n\
          \n\
-         Usage: monte-opoly [OPTIONS]\n\
+         Usage: markopoly [OPTIONS]\n\
          \n\
          Options:\n\
            --turns <N>   Player turns per game (default: 100)\n\
